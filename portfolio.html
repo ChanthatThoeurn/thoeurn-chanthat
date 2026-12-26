@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Meet Thoeurn Chanthat: DevOps engineer in Cambodia. Explore cloud infrastructure projects, technical skills and certificates." />
+    <title>Thoeurn Chanthat — Portfolio</title>
+    <link rel="stylesheet" href="css/portfolio.css" />
+  </head>
+  <body>
+    <a class="skip" href="#profile">Skip to portfolio</a>
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Back to main website"
+        >tc<span>●</span></a
+      ><span class="edition">ENGINEERING PORTFOLIO / CAMBODIA</span
+      ><a class="back" href="index.html">Main website ↗</a>
+    </header>
+    <aside class="rail">
+      <span class="rail-caption">THE PORTFOLIO</span>
+      <nav aria-label="Portfolio sections">
+        <a href="#profile" aria-current="location"
+          ><span>01</span> Introduction</a
+        ><a href="#projects"><span>02</span> Selected work</a
+        ><a href="#expertise"><span>03</span> Expertise</a
+        ><a href="#journey"><span>04</span> My journey</a
+        ><a href="#architecture"><span>05</span> Architecture</a
+        ><a href="#credentials"><span>06</span> Credentials</a>
+      </nav>
+      <div class="rail-note">
+        <span class="status-dot"></span> Open to opportunities
+        <p>
+          Cloud infrastructure.<br />Thoughtful automation.<br />Continuous
+          learning.
+        </p>
+        <a data-mail>Let’s connect ↗</a>
+      </div>
+    </aside>
+    <main>
+      <section id="profile" class="intro">
+        <div class="intro-copy">
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h1>Thoeurn<br /><span>Chanthat.</span></h1>
+          <p class="role">DevOps Engineer <span>—</span> Cambodia</p>
+          <p class="intro-statement">
+            I build reliable systems.<br />And automate what matters.
+          </p>
+          <p class="intro-description">
+            From cloud infrastructure to delivery pipelines, I turn complex
+            ideas into repeatable, observable systems.
+          </p>
+          <div class="intro-actions">
+            <a class="primary" href="#projects"
+              >Explore my work <span>↓</span></a
+            ><a class="text-link" data-gh target="_blank" rel="noreferrer"
+              >GitHub ↗</a
+            >
+          </div>
+        </div>
+        <figure class="portrait">
+  <div class="portrait-photo">
+    <img
+      id="portrait"
+      src="assets/that.jpg"
+      alt="Thoeurn Chanthat — DevOps Engineer"
+      fetchpriority="high"
+    >
+  </div>
+</figure>
+        <div class="intro-bottom">
+          <span>Infrastructure, made intentional.</span>
+          <div><b id="project-count">04</b><span>Hands-on projects</span></div>
+          <div><b id="certificate-count">03</b><span>Certificates</span></div>
+          <a href="#projects" aria-label="Go to selected work">↓</a>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">02 / SELECTED WORK</p>
+            <h2>Learning by <em>building.</em></h2>
+          </div>
+          <p>
+            Real exploration. Practical systems.<br />A selection of my labs and
+            assignments.
+          </p>
+        </div>
+        <div id="project-list" class="project-grid"></div>
+      </section>
+      <section id="expertise">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">03 / TECHNICAL EXPERTISE</p>
+            <h2>The tools behind<br /><em>the work.</em></h2>
+          </div>
+          <p>
+            From the first provisioned resource<br />to the last signal on a
+            dashboard.
+          </p>
+        </div>
+        <div id="skill-list" class="skill-grid"></div>
+      </section>
+      <section id="journey">
+        <div class="journey-layout">
+          <div>
+            <p class="eyebrow">04 / MY JOURNEY</p>
+            <h2>Always building.<br /><em>Always learning.</em></h2>
+            <p class="section-description">
+              I explore the systems behind modern applications, from cloud
+              networking and provisioning to container platforms and delivery
+              automation.
+            </p>
+            <p class="small-note">
+              A hands-on learning journey, built through labs and assignments.
+            </p>
+          </div>
+          <ol id="journey-list" class="timeline"></ol>
+        </div>
+      </section>
+      <section id="architecture" class="architecture">
+        <p class="eyebrow">05 / SYSTEMS THINKING</p>
+        <h2>From commit<br />to <em>confidence.</em></h2>
+        <p class="section-description">
+          A reference delivery architecture connecting code, infrastructure and
+          runtime operations into one repeatable loop.
+        </p>
+        <div class="architecture-flow">
+          <div>
+            <span>01 / DELIVERY</span>
+            <h3>Code. Check. Package.</h3>
+            <p>GitHub → Jenkins & SonarQube → Nexus</p>
+          </div>
+          <div>
+            <span>02 / PLATFORM</span>
+            <h3>Provision. Run. Serve.</h3>
+            <p>Terraform & Ansible → Kubernetes → FastAPI</p>
+          </div>
+          <div>
+            <span>03 / FEEDBACK</span>
+            <h3>Observe. Learn. Improve.</h3>
+            <p>Prometheus · Grafana · logs · alerts</p>
+          </div>
+        </div>
+        <details>
+          <summary>Explore the AWS delivery walkthrough <span>+</span></summary>
+          <ol class="delivery">
+            <li>Commit <small>Developer pushes to Git</small></li>
+            <li>Security scan <small>SCA · SAST</small></li>
+            <li>Build <small>Compile and package</small></li>
+            <li>Manual approval <small>Release gate</small></li>
+            <li>Staging <small>Elastic Beanstalk test environment</small></li>
+            <li>DAST test <small>Validate the running application</small></li>
+            <li>Production <small>Controlled release</small></li>
+            <li>Observe <small>CloudWatch · CloudTrail · alerts</small></li>
+          </ol>
+        </details>
+        <p class="architecture-note">
+          Reference architecture / learning portfolio — not a live deployment.
+        </p>
+      </section>
+      <section id="credentials">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">06 / CREDENTIALS</p>
+            <h2>Foundations for<br /><em>what comes next.</em></h2>
+          </div>
+          <p>
+            Courses completed. Knowledge applied.<br />Select a certificate to
+            read it in full.
+          </p>
+        </div>
+        <div id="certificate-list" class="certificate-grid"></div>
+      </section>
+      <footer id="contact">
+        <p class="eyebrow">LET’S BUILD SOMETHING TOGETHER</p>
+        <h2>Your next challenge.<br /><em>My next chapter.</em></h2>
+        <a class="contact-link" data-mail>Let’s talk <span>↗</span></a>
+        <div class="footer-bottom">
+          <span>© <span id="year"></span> Thoeurn Chanthat</span
+          ><a data-gh target="_blank" rel="noreferrer">GitHub ↗</a
+          ><a href="#profile">Back to top ↑</a>
+        </div>
+      </footer>
+    </main>
+    <dialog id="certificate-dialog" aria-label="Certificate preview">
+      <div class="dialog-heading">
+        <h2 id="certificate-title">Certificate</h2>
+        <button id="close-certificate" aria-label="Close certificate">✕</button>
+      </div>
+      <img id="certificate-image" alt="" />
+    </dialog>
+    <noscript
+      ><p>
+        Please enable JavaScript to display projects and certificates, or
+        <a href="index.html">visit the main website</a>.
+      </p></noscript
+    >
+    <script src="js/config.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/portfolio.js"></script>
+  </body>
+</html>

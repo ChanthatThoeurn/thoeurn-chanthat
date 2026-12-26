@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thoeurn Chanthat — DevOps Engineer</title>
+<meta name="claude:search" content="Dark-mode personal portfolio for Thoeurn Chanthat, a DevOps engineer in Cambodia. Visitors scroll through an animated hero, a tech stack with colored icons, an experience timeline, project cards and a small interactive terminal. Similar to a developer portfolio or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E🚀%3C/text%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#home">Skip to content</a>
+<div id="prog"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<header>
+  <a class="logo" href="#home">chanthat<b>.dev</b></a>
+  <div style="display:flex;gap:8px;align-items:center">
+    <nav id="nav"><a href="#about">About</a><a href="#stack">Stack</a><a href="#journey">Experience</a><a href="#work">Projects</a><a href="#architecture">Architecture</a><a href="#certs">Certificates</a><a href="#terminal">Terminal</a><a href="#contact">Contact</a></nav>
+    <button id="theme" aria-label="Toggle dark and light mode">☀</button>
+    <button id="mb" class="menu" style="border:1px solid var(--line);background:var(--card);color:var(--tx);height:38px;border-radius:10px;padding:0 12px" aria-label="Menu">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div>
+    <span class="kicker mono">// devops engineer · cambodia</span>
+    <span class="hello"><i class="dot"></i> Open to opportunities</span>
+    <h1>I build reliable systems and <span class="grad">automate what matters.</span></h1>
+    <div class="type mono" id="type"></div>
+    <p class="lead">I’m Thoeurn Chanthat, a DevOps engineer focused on cloud infrastructure, Kubernetes and CI/CD. I turn complex infrastructure into repeatable, observable systems.</p>
+    <div class="btns"><a class="btn p" href="#work">See my projects</a><a class="btn" href="#" data-gh target="_blank" rel="noreferrer">GitHub profile</a><a class="btn" href="portfolio.html" target="_blank" rel="noreferrer">View portfolio ↗</a></div>
+    <div class="stats"><div><b class="grad" data-n="4">0</b><span>Lab projects</span></div><div><b class="grad" data-n="23">0</b><span>Technologies</span></div><div><b class="grad" data-n="2">0</b><span>Cloud platforms</span></div></div>
+    <a class="scroll-cue mono" href="#about"><span>↓</span> explore the work</a>
+  </div>
+  <div class="orb" id="orb"><div class="ring"></div><div class="ring r2"></div><div class="me"><div><img id="photo" alt="Profile photo" hidden><span id="ini" class="grad">TC</span></div></div></div>
+</section>
+
+<div class="marq"><div class="track" id="marq"></div></div>
+
+<section id="about">
+  <div class="about rv">
+    <div><h2>Infrastructure should be <span class="grad">repeatable by design.</span></h2>
+    <p>I explore the systems behind modern applications, from cloud networking and provisioning to container platforms and delivery automation.</p>
+    <p>My hands-on learning covers AWS and Google Cloud, Terraform, Ansible, Kubernetes labs, CI/CD tooling and data pipelines. This portfolio documents the work and the architecture behind it.</p></div>
+    <div class="facts"><div class="fact"><b>Cloud platforms</b><span>AWS, Google Cloud, Cloudflare</span></div><div class="fact"><b>Infrastructure as code</b><span>Terraform, Ansible, Kubespray</span></div><div class="fact"><b>Orchestration</b><span>Docker and Kubernetes</span></div></div>
+  </div>
+</section>
+
+<section id="stack">
+  <h2 class="rv">Tech stack</h2><p class="sub rv">Every tool I work with, grouped by what it does.</p>
+  <div class="cats" id="cats"></div>
+</section>
+
+<section id="journey">
+  <h2 class="rv">Experience</h2><p class="sub rv">How my DevOps path has built up, step by step.</p>
+  <div class="tl" id="tl"></div>
+</section>
+
+<section id="work">
+  <h2 class="rv">Selected projects</h2><p class="sub rv">Hands-on labs and assignments. Move your cursor over a card.</p>
+  <div class="projs" id="projs"></div>
+</section>
+
+<section id="architecture">
+  <div class="arch-head rv">
+    <div><span class="kicker mono">// systems thinking</span><h2>Architecture that <span class="grad">scales with intent.</span></h2></div>
+    <p class="sub">A reference delivery architecture connecting code, infrastructure and runtime operations into one repeatable loop.</p>
+  </div>
+  <div class="arch-diagram rv" aria-label="DevOps architecture flow">
+    <div class="arch-lane">
+      <span class="lane-label mono">01 / delivery</span>
+      <div class="arch-node source"><span class="node-icon text-icon">⌘</span><div><b>Source control</b><small>GitHub · pull requests</small></div></div>
+      <span class="arch-arrow">→</span>
+      <div class="arch-node pipeline"><span class="node-icon"><img src="assets/logos/Jenkins.png" alt="Jenkins"></span><div><b>CI / quality</b><small>Jenkins · SonarQube</small></div></div>
+      <span class="arch-arrow">→</span>
+      <div class="arch-node registry"><span class="node-icon text-icon">▣</span><div><b>Artifacts</b><small>Nexus · container images</small></div></div>
+    </div>
+    <div class="arch-connector"><span></span><i></i><span></span></div>
+    <div class="arch-lane">
+      <span class="lane-label mono">02 / platform</span>
+      <div class="arch-node infra"><span class="node-icon"><img src="assets/logos/HashiCorp Terraform.png" alt="Terraform"></span><div><b>Infrastructure as code</b><small>Terraform · Ansible</small></div></div>
+      <span class="arch-arrow">→</span>
+      <div class="arch-node runtime"><span class="node-icon"><img src="assets/logos/Kubernetes.png" alt="Kubernetes"></span><div><b>Kubernetes runtime</b><small>GKE · Docker · Kubespray</small></div></div>
+      <span class="arch-arrow">→</span>
+      <div class="arch-node service"><span class="node-icon"><img src="assets/logos/FastAPI.png" alt="FastAPI"></span><div><b>Application services</b><small>FastAPI · data pipelines</small></div></div>
+    </div>
+    <div class="arch-observe"><span class="mono">03 / feedback loop</span><b>Observe → learn → improve</b><small>Prometheus · Grafana · logs · alerts</small></div>
+  </div>
+  <div class="flow-card rv">
+    <div class="flow-title"><div><span class="kicker mono">// interactive architecture</span><h3>AWS delivery flow</h3></div><span class="flow-status mono">Interactive walkthrough</span></div>
+    <p class="flow-hint">Select a stage to explore its tools, inputs and outputs. This is an architecture walkthrough, not a live deployment.</p>
+    <div class="flow-steps">
+      <svg class="flow-lines" aria-hidden="true"><defs><marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="currentColor"/></marker></defs><g id="flow-paths"></g></svg>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">01</span><b>Commit</b><small>Developer pushes to Git</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">02</span><b>Security scan</b><small>SCA · SAST</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">03</span><b>Build</b><small>Compile and package artifact</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">04</span><b>Manual approval</b><small>Release gate before deploy</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">05</span><b>Staging</b><small>Elastic Beanstalk test env</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">06</span><b>DAST test</b><small>Validate running application</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">07</span><b>Production</b><small>Controlled release to users</small></button>
+      <button type="button" class="flow-step" aria-controls="flow-detail" aria-pressed="false"><span class="flow-num">08</span><b>Observe</b><small>CloudWatch · CloudTrail · alerts</small></button>
+    </div>
+    <section id="flow-detail" class="flow-detail" aria-label="Selected pipeline stage" aria-live="polite" aria-atomic="true"></section>
+    <div class="flow-controls"><button type="button" class="btn" id="flow-prev">← Previous</button><button type="button" class="btn" id="flow-play" aria-pressed="false">▶ Play flow</button><span id="flow-position" class="mono"></span><button type="button" class="btn" id="flow-next">Next →</button></div>
+  </div>
+  <div class="arch-principles">
+    <div class="principle rv"><span>01</span><b>Automate the repeatable</b><p>Provision environments and delivery paths from versioned configuration.</p></div>
+    <div class="principle rv"><span>02</span><b>Make systems observable</b><p>Use useful signals to understand health before users report a problem.</p></div>
+    <div class="principle rv"><span>03</span><b>Design for recovery</b><p>Keep changes small, traceable and easy to roll back when needed.</p></div>
+  </div>
+</section>
+
+<section id="certs">
+  <div class="cert-heading"><div><h2 class="rv">Certificates</h2><p class="sub rv">Courses and certifications I have completed. Click a card to view it full size.</p></div><a class="btn cert-pdf rv" href="assets/certs/certificates.pdf" target="_blank" rel="noreferrer">View all as PDF <span aria-hidden="true">↗</span></a></div>
+  <div class="certs" id="certs-grid"></div>
+</section>
+
+<section id="terminal">
+  <h2 class="rv">Try the terminal</h2><p class="sub rv">A simulated shell in your browser. Click a command or type one.</p>
+  <div class="term rv">
+    <div class="tbar mono"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span style="margin-left:8px">chanthat@portfolio: ~</span></div>
+    <div class="tout mono" id="out"></div>
+    <div class="tin mono"><span>visitor@chanthat:~$</span><form id="f" style="flex:1;display:flex"><input id="in" autocomplete="off" aria-label="Terminal command" placeholder="type help…"></form></div>
+  </div>
+  <div style="margin-top:12px" class="mono" id="chips"></div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="rv">Let’s build something <span class="grad">reliable together.</span></h2>
+  <p class="sub rv" style="margin-inline:auto">Interested in cloud infrastructure, automation or collaboration? Find me on GitHub or send an email.</p>
+  <div class="btns rv"><a class="btn p" href="#" data-gh target="_blank" rel="noreferrer">Connect on GitHub</a><a class="btn" href="#" data-mail>Email me</a><a class="btn" href="portfolio.html" target="_blank" rel="noreferrer">View portfolio ↗</a></div>
+  <p class="mono" data-domain style="color:var(--mut);margin-top:26px"></p>
+</section>
+</main>
+<div id="lb" role="dialog" aria-label="Certificate viewer" hidden><button id="lbx" aria-label="Close">✕</button><img id="lbi" alt="Certificate"></div>
+<footer>© <span id="yr"></span> Thoeurn Chanthat. Built with curiosity and code.</footer>
+
+<script src="js/config.js"></script>
+<script src="js/logos.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
